@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Caça ao Tesouro ❤️</title>
+
+<style>
+
+body{
+    font-family: Arial, sans-serif;
+    background: #ffe6f0;
+    text-align: center;
+    padding: 50px;
+}
+
+.caixa{
+    background: white;
+    max-width: 700px;
+    margin: auto;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 0 15px rgba(0,0,0,0.2);
+}
+
+button{
+    padding: 10px 20px;
+    margin: 10px;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    font-size: 16px;
+    background-color: #ff4d88;
+    color: white;
+}
+
+button:hover{
+    opacity: 0.9;
+}
+
+input{
+    padding: 10px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    width: 220px;
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="caixa">
+
+    <h1>❤️ Caça ao Tesouro ❤️</h1>
+
+    <div id="conteudo">
+
+        <h2>Área Secreta</h2>
+
+        <p>
+            Digite a senha para encontrar o tesouro ❤️
+        </p>
+
+        <input
+            type="password"
+            id="senha"
+            placeholder="Digite a senha">
+
+        <br><br>
+
+        <button onclick="verificarSenha()">
+            Entrar
+        </button>
+
+    </div>
+
+</div>
+
+<script>
+
+function verificarSenha(){
+
+    let senha = document.getElementById("senha").value;
+
+    if(senha === "girassol"){
+
+        document.getElementById("conteudo").innerHTML = `
+            <p>
+                Olá, amor. Preparei uma pequena aventura para você.
+                Existem algumas pistas até chegar ao tesouro final. ❤️
+            </p>
+
+            <button onclick="pista1()">
+                Começar
+            </button>
+        `;
+
+    }else{
+
+        alert("Senha incorreta");
+    }
+}
+
+function pista1(){
+
+    document.getElementById("conteudo").innerHTML = `
+        <h2> Pista 1</h2>
+
+        <p>Onde nossa história começou?</p>
+
+        <button onclick="pista2()">Tinder </button>
+        <button onclick="erro()">Marte </button>
+        <button onclick="erro()">Hogwarts </button>
+    `;
+}
+
+function pista2(){
+
+    document.getElementById("conteudo").innerHTML = `
+        <h2> Pista 2</h2>
+
+        <p>O que é mais importante para construir algo especial entre duas pessoas?</p>
+
+        <button onclick="erro()">Dinheiro </button>
+        <button onclick="pista3()">Confiança </button>
+        <button onclick="erro()">Mesmo signo </button>
+    `;
+}
+
+function pista3(){
+
+    document.getElementById("conteudo").innerHTML = `
+        <h2> Pista 3</h2>
+
+        <p>O que eu mais quero continuar fazendo com você?</p>
+
+        <button onclick="pista4()">Conhecer você cada vez mais </button>
+        <button onclick="erro()">Ganhar na loteria </button>
+        <button onclick="erro()">Virar astronauta </button>
+    `;
+}
+
+function pista4(){
+
+    document.getElementById("conteudo").innerHTML = `
+        <h2> Pista 4</h2>
+
+        <p>O que eu sinto quando converso com você?</p>
+
+        <button onclick="erro()">Tédio </button>
+        <button onclick="pista5()">Segurança e cumplicidade </button>
+        <button onclick="erro()">Medo de ETs </button>
+    `;
+}
+
+function pista5(){
+
+    document.getElementById("conteudo").innerHTML = `
+        <h2> Pista 5</h2>
+
+        <p>O que eu espero para a nossa história?</p>
+
+        <button onclick="erro()">Que termine amanhã </button>
+        <button onclick="finalTesouro()">Que continue crescendo </button>
+        <button onclick="erro()">Que vire um filme de ação </button>
+    `;
+}
+
+function finalTesouro(){
+
+    document.getElementById("conteudo").innerHTML = `
+        <h1> Tesouro Encontrado 🏆 </h1>
+
+        <p style="font-size:20px; line-height:1.8;">
+            Parabéns, você encontrou o tesouro!
+            <br><br>
+
+            Mas a verdade é que ele nunca esteve escondido.
+            <br><br>
+
+            Desde que você apareceu, meus dias ficaram mais leves,
+            minhas risadas mais sinceras e minhas expectativas para o futuro mais bonitas.
+            <br><br>
+
+            Ainda estamos escrevendo os primeiros capítulos da nossa história,
+            mas eu adoro a forma como estamos construindo tudo isso.
+            <br><br>
+
+            Obrigado por cada conversa, cada momento e por ser exatamente quem você é.❤️
+            <br><br>
+
+            
+        </p>
+    `;
+}
+
+function erro(){
+    alert("Ops! Essa não é a resposta certa ");
+}
+
+</script>
+
+</body>
+</html>
